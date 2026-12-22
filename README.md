@@ -1,79 +1,86 @@
 # K-Spot Privacy Policy
 
-*Last updated: July 15, 2025*
+*Last updated: December 21, 2026*
 
-## About K-Spot
-
-K-Spot is a mobile application that helps users discover authentic Korean businesses in Orange County, California. This privacy policy explains how we collect, use, and protect your information.
+K-Spot is a mobile app for finding Korean-owned businesses in the United States, starting in Orange County, California. This policy explains what we collect, why, how long we keep it, and how to delete it.
 
 ## Information We Collect
 
-### 1. Camera and Photos
-- **Purpose**: Allow business owners to take and upload photos of their establishments
-- **Usage**: Photos are used exclusively for business listings
-- **Access**: Camera is only accessed when you explicitly choose to take a photo
-- **Storage**: Photos are stored securely in Firebase Storage
+### When you use the app without an account
+You can browse K-Spot without creating an account.
 
-### 2. Location Services
-- **Purpose**: Show Korean businesses near your current location
-- **Usage**: Calculate distances and provide "Nearby" business recommendations
-- **Access**: Location is only accessed while the app is in active use
-- **Storage**: We do not store or track your location history
+- **Location**: With your permission, the app uses your device's location while it is open to find businesses near you and show distances. We do not store your location or a history of it. You can choose a region instead of sharing your location.
+- **Favorites** you save without an account stay on your device.
+- **App usage**: Google Analytics for Firebase records how the app is used (screens viewed, searches, businesses opened, app version and device type) so we can improve it.
 
-### 3. User Account Information
-- **What we collect**: Email address, display name (when you create an account)
-- **Purpose**: Enable features like favorites, reviews, and business registration
-- **Optional**: You can use the app without creating an account
+### When you create an account
+- **Account**: your email address, your name, and how you sign in (email and password, or Google). Passwords are handled by Firebase Authentication; we never see them.
+- **Profile**: an optional photo, bio and location (a city or area you type in). Your bio and location are visible only to you; your name and photo are shown with your reviews.
+- **Reviews**: the rating, title, text and photos you post, shown publicly with your name and photo, and the "helpful" votes you give.
+- **Favorites**: the businesses you save, so they are on every device you sign in on.
+- **Reports**: the reviews you report and why.
+- **Feedback and place suggestions**: what you write, any screenshots you attach, and your name and email so we can follow up.
+- **Business submissions**: the business details and photos you submit for a listing.
 
-### 4. Business Information
-- **What we collect**: Business details provided during registration (name, address, hours, etc.)
-- **Purpose**: Display business information to other users
-- **Control**: Business owners can update their information anytime
+When you are signed in, app usage data is linked to your account ID, not to your name or email.
 
-## How We Use Your Information
+### Camera and photos
+The app opens the camera or your photo library only when you choose to add a photo to a review, your profile, feedback or a business listing.
 
-- **Business Discovery**: Help users find Korean businesses
-- **Personalization**: Save favorites and preferences
-- **Communication**: Send important updates about your business listing (if applicable)
-- **Improvement**: Analyze app usage to improve features
+## How We Use Information
 
-## Data Storage and Security
+- Show businesses near you or in a region you choose
+- Show reviews with their author's name and photo, and calculate business ratings from them
+- Keep your favorites across devices
+- Answer your feedback and add the places you suggest
+- Review reports and look into abuse, such as harmful reviews
+- Understand how the app is used, to improve it
 
-- All data is stored in **Firebase** (Google Cloud Platform)
-- We use industry-standard encryption for data transmission
-- Photos are stored in secure cloud storage with access controls
-- We do not sell or share your personal information with third parties
+We do not sell your personal information, share it for advertising, or use it to show you ads.
+
+## Service Providers
+
+- **Firebase (Google)**: sign-in, database, photo storage, server functions and analytics
+- **Google Sign-In**: if you choose to sign in with Google
+- **Mapbox**: maps. Your device requests map images from Mapbox, which receives the area shown and your IP address.
+- **Expo**: delivers app updates
+- **Discord**: our staff are notified in a private channel when feedback, a business submission or a review report arrives. The notice includes its title, a short excerpt and the author's name, never an email address.
+
+## Keeping and Deleting Your Data
+
+You can delete your account at any time in the app (**Profile → Edit Profile → Delete account**) or by email. See [Delete your account and data](./data-deletion.md).
+
+**Deleted right away**: your sign-in account, profile, profile photo and favorites, your reviews and their photos (business ratings are recalculated without them), your helpful votes, and your email address on feedback you sent.
+
+**Kept for 90 days, visible only to K-Spot staff, then deleted**:
+- a copy of each deleted review and its photos. This applies to any deleted review, whether its author, our staff or account deletion removed it.
+- a record of the deleted account: the name and email address at the time, the number of reviews and the date.
+- feedback and place suggestions you sent, without your email address.
+
+We keep these so we can look into abuse, such as harmful reviews deleted to avoid a report, or someone returning with the same email. If a report about one of your reviews is still open after 90 days, that review and the account record are kept until the report is resolved, then deleted.
+
+**Not deleted**:
+- business listings you submitted, because they describe the business rather than you. Email us to have a listing removed.
+- reports you filed about other people's reviews, which remain as a record of our decision with only your account ID.
+- app usage data in Google Analytics, which is kept according to Google Analytics' retention settings.
 
 ## Your Rights
 
-You have the right to:
-- Access your personal information
-- Update or correct your information
-- Delete your account and associated data
-- Opt-out of non-essential features
-
-## Third-Party Services
-
-We use the following services:
-- **Firebase** (Google): Authentication, database, and storage
-- **Google Maps**: Display business locations
-- **Expo**: App development and updates
+You can see and correct your profile in the app, and delete your account as described above. You can also email us to ask what we hold about you, to correct it or to delete it. California residents have the right to know, correct and delete their personal information, and we do not sell or share it.
 
 ## Children's Privacy
 
-K-Spot is not intended for children under 13. We do not knowingly collect information from children under 13.
+K-Spot is not intended for children under 13, and we do not knowingly collect information from them.
 
 ## Changes to This Policy
 
-We may update this privacy policy from time to time. We will notify you of any significant changes through the app.
+We update this page when our practices change and note the date at the top. We will tell you in the app about significant changes.
 
 ## Contact Us
 
-For questions about this privacy policy or your data:
-- Email: support@kspot-app.com
+- Email: support@kspot.app
 - GitHub: https://github.com/k-spot-app
-
 
 ---
 
-© 2025 K-Spot App. All rights reserved.
+© 2026 K-Spot App. All rights reserved.
