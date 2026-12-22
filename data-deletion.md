@@ -21,7 +21,7 @@ If you can't use the app, email **support@kspot.app** from the address of your K
 Visible only to K-Spot staff, to look into abuse, and then deleted:
 - A copy of your deleted reviews and their photos
 - A record of the deleted account: the name and email address at the time, the number of reviews and the date
-- Feedback and place suggestions you sent, without your email address
+- Feedback, place suggestions and owner verification requests you sent, without your email address
 
 If a report about one of your reviews is still open after 90 days, that review and the account record are kept until the report is resolved.
 
@@ -55,7 +55,7 @@ If a report about one of your reviews is still open after 90 days, that review a
 악용을 막기 위해 운영자만 볼 수 있게 보관한 뒤 지워요.
 - 지운 리뷰와 사진의 사본
 - 삭제한 계정의 기록: 당시 이름과 이메일 주소, 리뷰 수, 삭제한 날짜
-- 보낸 피드백과 가게 제보 (이메일 주소는 빼고)
+- 보낸 피드백, 가게 제보, 사장님 인증 요청 (이메일 주소는 빼고)
 
 90일이 지나도 내 리뷰에 대한 신고가 처리 중이면, 그 리뷰와 계정 기록은 신고가 처리될 때까지 보관해요.
 
@@ -65,4 +65,4 @@ If a report about one of your reviews is still open after 90 days, that review a
 - Google Analytics의 앱 사용 기록: Google Analytics 보관 설정에 따라 보관돼요
 
 ---
-Last updated: December 21, 2026
+Last updated: December 22, 2026

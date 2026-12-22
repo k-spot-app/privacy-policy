@@ -1,6 +1,6 @@
 # K-Spot Privacy Policy
 
-*Last updated: December 21, 2026*
+*Last updated: December 22, 2026*
 
 K-Spot is a mobile app for finding Korean-owned businesses in the United States, starting in Orange County, California. This policy explains what we collect, why, how long we keep it, and how to delete it.
 
@@ -20,6 +20,7 @@ You can browse K-Spot without creating an account.
 - **Favorites**: the businesses you save, so they are on every device you sign in on.
 - **Reports**: the reviews you report and why.
 - **Feedback and place suggestions**: what you write, any screenshots you attach, and your name and email so we can follow up.
+- **Owner verification**: if you ask to manage a business as its owner or manager, the name people there know you by, your role and an optional note. We verify it by calling the phone number listed for the business, or by asking you by email for a document showing the business's name and address, which we delete once checked.
 - **Business submissions**: the business details and photos you submit for a listing.
 
 When you are signed in, app usage data is linked to your account ID, not to your name or email.
@@ -32,7 +33,7 @@ The app opens the camera or your photo library only when you choose to add a pho
 - Show businesses near you or in a region you choose
 - Show reviews with their author's name and photo, and calculate business ratings from them
 - Keep your favorites across devices
-- Answer your feedback and add the places you suggest
+- Answer your feedback, add the places you suggest, and verify business owners
 - Review reports and look into abuse, such as harmful reviews
 - Understand how the app is used, to improve it
 
@@ -55,7 +56,7 @@ You can delete your account at any time in the app (**Profile â†’ Edit Profile â
 **Kept for 90 days, visible only to K-Spot staff, then deleted**:
 - a copy of each deleted review and its photos. This applies to any deleted review, whether its author, our staff or account deletion removed it.
 - a record of the deleted account: the name and email address at the time, the number of reviews and the date.
-- feedback and place suggestions you sent, without your email address.
+- feedback, place suggestions and owner verification requests you sent, without your email address.
 
 We keep these so we can look into abuse, such as harmful reviews deleted to avoid a report, or someone returning with the same email. If a report about one of your reviews is still open after 90 days, that review and the account record are kept until the report is resolved, then deleted.
 
