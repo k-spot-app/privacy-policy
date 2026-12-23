@@ -2,7 +2,7 @@
 
 *Last updated: December 22, 2026*
 
-K-Spot is a mobile app for finding Korean-owned businesses in the United States, starting in Orange County, California. This policy explains what we collect, why, how long we keep it, and how to delete it.
+K-Spot is a mobile app and a website (www.kspot.app) for finding Korean-owned businesses in the United States, starting in Orange County, California. This policy explains what we collect, why, how long we keep it, and how to delete it.
 
 ## Information We Collect
 
@@ -25,6 +25,12 @@ You can browse K-Spot without creating an account.
 
 When you are signed in, app usage data is linked to your account ID, not to your name or email.
 
+### When you visit the website
+The website has no accounts and does not ask for your location.
+
+- **Website usage**: Vercel Web Analytics counts page views without cookies. Google Analytics uses cookies to record the pages you view, what you search for on the site, the buttons you use (such as call, directions, share or open in the app) and how you arrived (for example, a link shared in a chat), along with your device, browser and approximate location from your IP address. Visitors from the European Economic Area, the United Kingdom and Switzerland are counted without Google Analytics cookies.
+- You can block cookies in your browser settings, or install Google's [opt-out add-on](https://tools.google.com/dlpage/gaoptout).
+
 ### Camera and photos
 The app opens the camera or your photo library only when you choose to add a photo to a review, your profile, feedback or a business listing.
 
@@ -35,13 +41,15 @@ The app opens the camera or your photo library only when you choose to add a pho
 - Keep your favorites across devices
 - Answer your feedback, add the places you suggest, and verify business owners
 - Review reports and look into abuse, such as harmful reviews
-- Understand how the app is used, to improve it
+- Understand how the app and the website are used, to improve them
 
 We do not sell your personal information, share it for advertising, or use it to show you ads.
 
 ## Service Providers
 
 - **Firebase (Google)**: sign-in, database, photo storage, server functions and analytics
+- **Google Analytics**: website usage, as described above
+- **Vercel**: hosts the website and counts its page views without cookies
 - **Google Sign-In**: if you choose to sign in with Google
 - **Mapbox**: maps. Your device requests map images from Mapbox, which receives the area shown and your IP address.
 - **Expo**: delivers app updates
@@ -63,7 +71,7 @@ We keep these so we can look into abuse, such as harmful reviews deleted to avoi
 **Not deleted**:
 - business listings you submitted, because they describe the business rather than you. Email us to have a listing removed.
 - reports you filed about other people's reviews, which remain as a record of our decision with only your account ID.
-- app usage data in Google Analytics, which is kept according to Google Analytics' retention settings.
+- app and website usage data in Google Analytics, which is kept according to Google Analytics' retention settings.
 
 ## Your Rights
 
